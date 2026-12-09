@@ -1,20 +1,20 @@
 {
-  "name": "dack",
-  "package": "dack",
-  "version": "1.0.0",
-  "title": "مكتبة dack — مكتبة dack للغة APL للغة APL",
-  "description": "مكتبة dack للغة APL. كلمات عربية للغة APL تلف حزمة dack.",
-  "entry": "dack_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dack"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dack"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dack"
+ "name": "dack",
+ "package": "dack",
+ "version": "1.0.0",
+ "title": "مكتبة dack للغة APL",
+ "description": "مكتبة dack للغة APL. كلمات عربية للغة APL تلف حزمة dack.",
+ "entry": "dack_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dack"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dack"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dack"
 }
