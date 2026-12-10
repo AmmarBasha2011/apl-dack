@@ -3,7 +3,7 @@
  "package": "dack",
  "version": "1.0.0",
  "title": "مكتبة dack للغة APL",
- "description": "مكتبة dack للغة APL. كلمات عربية للغة APL تلف حزمة dack.",
+ "description": "صيغة ملفات نصية قابلة للتخزين في أي ملف نصي بأسماء عربية: التحميل والحفظ والتحويل إلى قاموس.",
  "entry": "dack_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
